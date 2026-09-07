@@ -1,0 +1,22 @@
+{
+  "name": "Dianis Nails",
+  "short_name": "Dianis",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/dianis-nails/",
+  "scope": "/dianis-nails/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/dianis-nails/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/dianis-nails/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
